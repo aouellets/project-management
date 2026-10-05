@@ -1,16 +1,17 @@
 # Project Management
 
-**Connect Claude to your project tracker and let it draft, file, and organize the work.** — built in-house by [Skill&nbsp;Me](https://skillme.dev).
+**Connect Claude to your project tracker and let it draft, file, and organize the work.** — built in-house by [Skill&nbsp;Me](https://skillme.dev/?utm_source=github&utm_medium=readme&utm_campaign=pack-project-management).
 
 Wire Claude directly into the tools your team plans in. This pack pairs official (and best-in-class community) MCP connectors for Notion, Jira/Confluence, Linear, Asana, ClickUp, monday.com, Airtable, and Trello with the authoring skills that make them sing - so Claude can draft a well-formed ticket and actually file it, design a database schema and build it, or set up a triage workflow and run it. Connectors authenticate via OAuth or a scoped token and act only within your existing permissions. Use when you want Claude to read, create, and move real work items instead of just talking about them.
 
-⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
-
 ## Install
 
-- **From the catalog:** [skillme.dev/pack/project-management](https://skillme.dev/pack/project-management) — install the whole pack into Claude in one step.
+- **Claude, ChatGPT, Codex, Cursor (connector):** [install the whole pack from skillme.dev](https://skillme.dev/pack/project-management?utm_source=github&utm_medium=readme&utm_campaign=pack-project-management) — one connection, then ask for any skill by name.
+- **As files for Codex, Cursor, or Claude Code:** `npx @skillme/cli add jira-ticket-writer linear-workflow notion-database --target all`
 - **With the skills CLI:** `npx skills add SkillMedev/project-management`
-- **Manually:** copy any `skills/<slug>/SKILL.md` into your Claude skills directory.
+- **Manually:** copy any `skills/<slug>/SKILL.md` into `.agents/skills/`, `.cursor/skills/`, or `.claude/skills/`.
+
+⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
 
 ## Skills in this pack
 
@@ -29,4 +30,4 @@ Wire Claude directly into the tools your team plans in. This pack pairs official
 ## License
 
 MIT — see [LICENSE](LICENSE). Skills are portable `SKILL.md` files; the canonical
-copies live in the [Skill&nbsp;Me catalog](https://skillme.dev).
+copies live in the [Skill&nbsp;Me catalog](https://skillme.dev/browse?utm_source=github&utm_medium=readme&utm_campaign=pack-project-management).
